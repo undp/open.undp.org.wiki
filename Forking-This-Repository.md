@@ -3,7 +3,7 @@ The steps below outline the process for maintaining a fork of the official repos
 __1)__ Click __Fork__.
 ![](https://dl.dropboxusercontent.com/u/31143618/pics/undp-wiki/fork.png)
 
-__2)__ Choose your personal github account
+__2)__ Choose your personal GitHub account
 
 Follow the steps outlined in the Data Update Process for [__Mac OSX__](https://github.com/undp/undp.github.com/wiki/Update-Process-for-Mac-OSX) or for [__Windows__](https://github.com/undp/undp.github.com/wiki/Update-Process-for-Windows-OS) to  
 __3)__ Clone the forked repo to your computer  
