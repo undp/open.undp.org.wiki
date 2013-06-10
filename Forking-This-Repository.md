@@ -21,7 +21,9 @@ __3)__ The new branch is automatically selected.
 
 __There are two important changes we must now make in order to make the site work properly from this location__
 
-__4)__ Delete the `CNAME` file.  
+__4)__ Delete the `CNAME` file located in the root of the project.
+![](https://dl.dropboxusercontent.com/u/31143618/pics/undp-wiki/cname.png)
+
 __5)__ Open the `_config.yml` file in your favorite text editor and update the `baseurl:` line (which should currently be blank) to read `baseurl: /undp.github.com`.
 ![](https://dl.dropboxusercontent.com/u/31143618/pics/undp-wiki/config.png)
 
