@@ -21,7 +21,7 @@
 - ![](http://cl.ly/image/2L400n101u1G/github-clone.png)
 
 ## Steps to Update
-### 5. Copy and replace all `.csv` files in the `download/undp-export/` folder
+### 5. Copy and replace `.xml` file and all changed `.csv` files in the `download/undp-export/` folder
 - Replace existing files with the updated export
 - Ensure these are correctly formatted CSV files
 
