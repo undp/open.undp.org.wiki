@@ -1,21 +1,21 @@
 #### Overall Process
-1. Export new CSV files and replace files in the `/bin/download/undp_export/` folder 
+1. Export new XML file and CSV files and replace files in the `/bin/download/undp_export/` folder 
 
 2. From within the `/bin` folder, run the following command: 
-    `./update.sh`
+    `./update.sh` or `./update.bat` if in Windows 
 
 3. Commit updated files to the Github repo 
 
 #### Step-by-Step
 
-1. Export new CSV files and replace existing files in the `bin/download/undp_export/` folder.  
+1. Export new XML and CSV files and replace existing files in the `bin/download/undp_export/` folder.  
 
 2. Open terminal and navigate to the `undp.github.com/bin` folder 
 
   ![](http://cl.ly/image/2R2X0x3q2Z1F/Screenshot%2012:6:12%205:31%20PM.png)
 
 3. From within the `/bin` folder, run the following command: 
-  Type `./update.sh` and hit `ENTER` 
+  Type `./update.sh` or `./update.bat` and hit `ENTER` 
 
   Your screen should look similar to this: 
 
