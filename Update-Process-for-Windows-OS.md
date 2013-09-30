@@ -23,7 +23,7 @@
 - You will know see the files copied to your computer and placed into the folder `Documents/Github/undp.github.com/`
 
 ## Steps to Update
-### 5. Copy and replace all `.csv` files in the `download/undp-export/` folder 
+### 5. Copy and replace `.xml` file and all changed `.csv` files in the `download/undp-export/` folder 
 - Replace existing files with the updated export
 - Ensure these are correctly formatted CSV files 
 
