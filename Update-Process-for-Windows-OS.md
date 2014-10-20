@@ -34,14 +34,17 @@
 - ![](http://cl.ly/image/3X2p0s0p1015/github-openshell.png)
 
 ### 8. Run processing script 
-- Navigate to the `bin/` folder to run the batch script for Windows. *Note: the batch script does not automatically run the zip process. This needs to be manually done.*
-- Enter the following commands: 
-```
-cd bin
-./update.bat
-```
-- You'll see the processing output. Close shell terminal. 
-- ![](https://dl.dropbox.com/u/29368453/github-process.png)
+
+1. Navigate to `/scripts` folder.
+
+2. Make sure you have installed the requirements:
+
+		$: pip install -r requirements.txt
+
+3. Run the main script
+
+		$: python start.py
+
 
 ### 9. Commit changes 
 - Navigate back to the Github app
