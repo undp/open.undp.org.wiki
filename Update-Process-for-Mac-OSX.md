@@ -26,24 +26,20 @@
 - Ensure these are correctly formatted CSV files
 
 ### 6. Open Terminal and run processing script
-- Navgiate to `undp.github.com/bin/` 
-```
-cd undp.github.com/
-cd bin/
-```
 
-- Run the batch script
-```
-./update.sh
-```
-- You'll see the processing output. Close terminal.
-- ![](http://cl.ly/image/3E0b3D3l2S0i/github-python-process.png)
+1. Make sure you have installed the requirements:
 
-### 9. Open Github App and Commit changes
+		$: pip install -r requirements.txt
+
+3. Run the main script located at `/scripts` folder
+
+		$: python start.py
+
+### 7. Open Github App and Commit changes
 - Navigate back to the Github app
 - You will now see the files that are changed
 - Enter a commit message and hit `commit`
 - ![](http://cl.ly/image/092O1X2n1E12/github-commit.png)
 
-### 10. Sync repository to push changes to the remote server
+### 8. Sync repository to push changes to the remote server
 - Select "Sync Branch" to sync and push your changes
