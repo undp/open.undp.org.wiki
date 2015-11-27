@@ -17,10 +17,10 @@
 ### 4. Clone repo to computer 
 - Click on the UNDP repository
 - ![](http://cl.ly/image/1o0X3q120X2k/github-front.png)
-- Select the `undp/undp.github.com` repository 
+- Select the `undp/open.undp.org` repository 
 - Select `CLONE` 
 - ![](http://cl.ly/image/1P2F2e3k1o0R/github-clone.png)
-- You will know see the files copied to your computer and placed into the folder `Documents/Github/undp.github.com/`
+- You will know see the files copied to your computer and placed into the folder `Documents/Github/open.undp.org/`
 
 ## Steps to Update
 ### 5. Copy and replace `.xml` file and all changed `.csv` files in the `download/undp-export/` folder 
