@@ -16,7 +16,7 @@
 
 ### 4. Clone repo to computer
 - Click on the UNDP repository
-- Select the `undp/undp.github.com` repository
+- Select the `undp/open.undp.org` repository
 - Select `Close to computer`
 - ![](http://cl.ly/image/2L400n101u1G/github-clone.png)
 
